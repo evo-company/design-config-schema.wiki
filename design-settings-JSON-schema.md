@@ -273,5 +273,3 @@ To learn more about JSON schema see [json-schema.org](https://json-schema.org)
 }
 ```
 </details>
-
-## To create a settings document, follow the link: [evo-company.github.io/design-config-schema](https://evo-company.github.io/design-config-schema/)
