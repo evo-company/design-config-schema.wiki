@@ -10,6 +10,7 @@ To learn more about JSON schema see [json-schema.org](https://json-schema.org)
 
 <details>
 <summary>Click to view</summary>
+
 ```json
 {
   "basic": {
@@ -272,4 +273,5 @@ To learn more about JSON schema see [json-schema.org](https://json-schema.org)
   }
 }
 ```
+
 </details>
