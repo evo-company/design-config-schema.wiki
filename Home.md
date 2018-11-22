@@ -273,3 +273,5 @@ To learn more about JSON schema see [json-schema.org](https://json-schema.org)
 }
 ```
 </details>
+
+# [design settings editor](https://evo-company.github.io/design-config-schema/)
